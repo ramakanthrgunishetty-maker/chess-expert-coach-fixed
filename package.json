@@ -1,0 +1,21 @@
+{
+  "name": "chess-expert-coach",
+  "version": "1.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "postinstall": "node scripts/copy-engine.mjs",
+    "predev": "node scripts/copy-engine.mjs",
+    "dev": "vite --host 0.0.0.0",
+    "prebuild": "node scripts/copy-engine.mjs",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "chess.js": "^1.4.0",
+    "stockfish": "^19.0.1"
+  },
+  "devDependencies": {
+    "vite": "^6.0.0"
+  }
+}
